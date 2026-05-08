@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸 Dia das Mães - Momentos Especiais 🌸</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Flores 🌸 -->
+    <div class="flor flor1">🌸</div>
+    <div class="flor flor2">🌸</div>
+    <div class="flor flor3">🌸</div>
+    <div class="flor flor4">🌸</div>
+    <div class="flor flor5">🌸</div>
+    <div class="flor flor6">🌸</div>
+    <div class="flor flor7">🌸</div>
+    <div class="flor flor8">🌸</div>
+    <div class="flor flor9">🌸</div>
+    <div class="flor flor10">🌸</div>
+    
+    <h1 id="frase"></h1>
+    
+    <img id="imagem" src="" alt="Momento especial" onclick="proximaFoto()">
+    
+    <div class="nav-buttons">
+        <button class="nav-btn" onclick="voltarFoto()">🌸 ◀ Anterior</button>
+        <button class="nav-btn" onclick="proximaFoto()">Próxima ▶ 🌸</button>
+    </div>
+    
+    <button class="carta-btn" onclick="abrirCarta()">Leia esta carta 💌</button>
+    
+    <!-- Modal da cartinha -->
+    <div id="modalCarta" class="modal">
+        <div class="modal-content">
+            <div class="lacinho">🎀</div>
+            <span class="fechar" onclick="fecharCarta()">&times;</span>
+            <div class="carta-conteudo">
+                <h2 class="carta-titulo">Para minha querida mãe...</h2>
+                <div class="carta-texto">
+                    <p><strong>Mamãe querida</strong></p>
+                    <br>
+                    <p>Você é a pessoa mais especial da minha vida!</p>
+                    <p>Cada momento ao seu lado é um presente que guardo com todo amor no meu coração.</p>
+                    <br>
+                    <p>Obrigada por cada sorriso, por cada abraço, por cada palavra de carinho.</p>
+                    <p>Obrigada por estar sempre ao meu lado, me apoiando e me amando incondicionalmente.</p>
+                    <br>
+                    <p>Você é minha inspiração, minha melhor amiga, meu porto seguro.</p>
+                    <p>Espero poder te dar todo o amor que você merece, hoje e sempre!</p>
+                    <br>
+                    <p>🌸 <strong>Te amo infinitamente!</strong> 🌸</p>
+                    <br>
+                    <p class="carta-assinatura">Com todo amor do mundo,<br>sua filha ❤️</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="progress-indicator" id="progressIndicator"></div>
+    
+    <div class="mensagem-especial">
+        🌸 Clique na foto ou nos botões para reviver momentos especiais! 🌸
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>

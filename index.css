@@ -1,0 +1,307 @@
+/* index.css - Estilo especial para o Dia das Mães */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f0ff 0%, #fff0f5 50%, #faf0ff 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Flores 🌸 espalhadas */
+.flor {
+    position: absolute;
+    font-size: 28px;
+    opacity: 0.2;
+    pointer-events: none;
+    animation: flutuarFlor 8s infinite ease-in-out;
+}
+
+.flor1 { top: 8%; left: 5%; animation-delay: 0s; }
+.flor2 { top: 20%; right: 8%; animation-delay: 1s; font-size: 24px; }
+.flor3 { bottom: 15%; left: 10%; animation-delay: 2s; font-size: 32px; }
+.flor4 { bottom: 25%; right: 5%; animation-delay: 0.5s; font-size: 26px; }
+.flor5 { top: 45%; left: 3%; animation-delay: 1.5s; font-size: 22px; }
+.flor6 { top: 60%; right: 12%; animation-delay: 2.5s; font-size: 30px; }
+.flor7 { top: 75%; left: 15%; animation-delay: 0.8s; font-size: 25px; }
+.flor8 { top: 35%; right: 3%; animation-delay: 1.8s; font-size: 27px; }
+.flor9 { bottom: 45%; left: 20%; animation-delay: 3s; font-size: 23px; }
+.flor10 { top: 50%; right: 18%; animation-delay: 2.2s; font-size: 29px; }
+
+@keyframes flutuarFlor {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(5deg); }
+}
+
+h1 {
+    font-family: "Great Vibes", cursive;
+    font-size: 3rem;
+    background: linear-gradient(135deg, #b088d9, #c4456c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 15px 35px;
+    border-radius: 60px;
+    display: inline-block;
+    margin-bottom: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: 2px solid white;
+    transition: all 0.3s ease;
+    max-width: 90%;
+    text-align: center;
+    z-index: 1;
+    position: relative;
+}
+
+img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.34, 1.2, 0.64, 1);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.15),
+                0 0 0 5px white,
+                0 0 0 12px #e0d0ff;
+    margin: 20px 0;
+    z-index: 1;
+    position: relative;
+}
+
+img:hover {
+    transform: scale(1.03) translateY(-8px);
+    box-shadow: 0 28px 40px rgba(0, 0, 0, 0.2),
+                0 0 0 5px white,
+                0 0 0 15px #d0b8ff;
+}
+
+/* Botões de navegação */
+.nav-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    z-index: 1;
+    position: relative;
+}
+
+.nav-btn {
+    background: white;
+    border: 2px solid white;
+    font-family: "Red Hat Display", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, #b088d9, #c4456c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    padding: 12px 28px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-btn:hover {
+    background: linear-gradient(135deg, #c4456c, #b088d9);
+    color: white;
+    transform: translateY(-3px);
+    background-clip: unset;
+    -webkit-background-clip: unset;
+    color: white;
+}
+
+/* Botão da cartinha */
+.carta-btn {
+    background: white;
+    border: 2px solid white;
+    font-family: "Red Hat Display", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    padding: 14px 32px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin: 20px 0 10px;
+    color: #c4456c;
+}
+
+.carta-btn:hover {
+    background: linear-gradient(135deg, #c4456c, #b088d9);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Modal da cartinha */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #fff9fc, #ffffff);
+    margin: 10% auto;
+    padding: 0;
+    border-radius: 30px;
+    width: 90%;
+    max-width: 550px;
+    position: relative;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+    border: 3px solid white;
+}
+
+.lacinho {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 55px;
+    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.15));
+    z-index: 10;
+    animation: balancar 2s infinite ease-in-out;
+}
+
+@keyframes balancar {
+    0%, 100% { transform: translateX(-50%) rotate(0deg); }
+    50% { transform: translateX(-50%) rotate(10deg); }
+}
+
+.fechar {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    color: #c4456c;
+    cursor: pointer;
+    transition: all 0.2s;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: white;
+}
+
+.fechar:hover {
+    background: #c4456c;
+    color: white;
+    transform: scale(1.1);
+}
+
+.carta-conteudo {
+    padding: 40px 35px 50px 35px;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.carta-titulo {
+    font-family: "Great Vibes", cursive;
+    font-size: 2rem;
+    color: #c4456c;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed #e0d0ff;
+    padding-bottom: 15px;
+}
+
+.carta-texto {
+    font-family: "Playfair Display", serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #4a4a4a;
+    text-align: center;
+}
+
+.carta-texto p {
+    margin: 10px 0;
+}
+
+.carta-assinatura {
+    font-family: "Great Vibes", cursive;
+    font-size: 1.3rem;
+    color: #c4456c;
+    margin-top: 20px;
+    text-align: right;
+}
+
+.progress-indicator {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    z-index: 1;
+    position: relative;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #d9c8f0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.dot.active {
+    width: 30px;
+    background: linear-gradient(90deg, #c4456c, #b088d9);
+    border-radius: 8px;
+}
+
+.mensagem-especial {
+    font-family: "Red Hat Display", sans-serif;
+    font-size: 1rem;
+    background: linear-gradient(135deg, #b088d9, #c4456c);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 40px;
+    font-weight: 600;
+    border: 2px solid white;
+    z-index: 1;
+    position: relative;
+}
+
+@media (max-width: 768px) {
+    img { width: 280px; height: 280px; }
+    h1 { font-size: 2.2rem; }
+    .flor { opacity: 0.15; font-size: 22px; }
+}
+
+@media (max-width: 480px) {
+    img { width: 250px; height: 250px; }
+    h1 { font-size: 1.8rem; }
+    .flor { opacity: 0.12; font-size: 18px; }
+    .lacinho { font-size: 45px; top: -18px; }
+}
